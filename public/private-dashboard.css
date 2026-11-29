@@ -1,3 +1,0 @@
-.private-tools{position:fixed;z-index:8;top:20px;right:5vw;display:flex;gap:10px}
-.private-tools button{border:1px solid #c0d3f1;border-radius:999px;padding:10px 16px;background:#102b53eF;color:#f6f8ff;font:700 12px system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}
-@media(max-width:600px){.private-tools{top:12px;right:12px;gap:6px}.private-tools button{padding:9px 10px;font-size:10px}}

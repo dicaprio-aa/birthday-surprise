@@ -2,17 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "outputDirectory": "public",
-  "functions": {
-    "api/private-page.js": {
-      "includeFiles": "private/**"
-    }
-  },
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/api/private-page"
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",

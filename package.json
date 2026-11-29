@@ -5,10 +5,5 @@
   "scripts": {
     "build": "node scripts/prepare-public.mjs",
     "test": "node --test"
-  },
-  "dependencies": {
-    "@supabase/ssr": "^0.6.1",
-    "@supabase/supabase-js": "^2.49.1",
-    "cookie": "^1.0.2"
   }
 }
