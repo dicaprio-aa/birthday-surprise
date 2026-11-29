@@ -9,10 +9,6 @@
   },
   "rewrites": [
     {
-      "source": "/wish",
-      "destination": "/wish.html"
-    },
-    {
       "source": "/",
       "destination": "/api/private-page"
     }
