@@ -1,0 +1,12 @@
+.tangled-art {
+  transform: none;
+  overflow: hidden;
+  border: 1px solid #eec57d80;
+  border-radius: 24px;
+  box-shadow: 0 18px 65px #eeb56030;
+  aspect-ratio: 4 / 5;
+  height: auto;
+}
+.tangled-art .photo { object-position: center; }
+
+.tangled-art { aspect-ratio: 16 / 10; }
